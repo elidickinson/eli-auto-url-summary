@@ -1,0 +1,10 @@
+{
+  "id": "eli-auto-url-summary",
+  "name": "Auto URL Summary",
+  "version": "1.0.0",
+  "minAppVersion": "0.12.17",
+  "description": "This plugin automatically fetches titles and summaries of URLs using LLM",
+  "author": "Eli",
+  "authorUrl": "https://github.com/esdentem",
+  "isDesktopOnly": false
+}
